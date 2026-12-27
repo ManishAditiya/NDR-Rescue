@@ -30,8 +30,8 @@ export async function readJson(req: Request): Promise<Record<string, any>> {
 
 const COOKIE = 'ndr_ops'
 const SESSION_MS = 12 * 3600_000
-/** Local development is open. A deployment without a password stays locked. */
-const open = () => !config.opsPassword && !config.isProduction
+/** Local development is open. A deployment without a password stays locked, unless it is marked as an open demo. */
+const open = () => config.opsDemoOpen || (!config.opsPassword && !config.isProduction)
 
 export async function isOps(): Promise<boolean> {
   if (open()) return true

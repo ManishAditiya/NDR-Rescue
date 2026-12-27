@@ -13,6 +13,8 @@ export const config = {
     return 'local-development-only-secret'
   },
   get opsPassword() { return process.env.OPS_PASSWORD || '' },
+  /** For a public demo on made-up customers. Never turn this on with real ones. */
+  get opsDemoOpen() { return process.env.OPS_DEMO_OPEN === 'true' },
   get cronSecret() { return process.env.CRON_SECRET || '' },
   get webhookSecret() { return process.env.WEBHOOK_SECRET || '' },
   get evalHooks() { return process.env.EVAL_HOOKS_ENABLED === 'true' },

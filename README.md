@@ -146,6 +146,7 @@ npm run eval:live -- http://localhost:3000   # through the hooks, against the re
 | `TMS_API_KEY` | The Dellivery sandbox key |
 | `APP_SECRET` | Signs sessions and encrypts stored TMS keys |
 | `OPS_PASSWORD` | Opens the console. Without it the console stays locked. |
+| `OPS_DEMO_OPEN` | `true` removes the console login, for a public demo on sandbox customers. Leave it unset for real ones. |
 | `CRON_SECRET` | Lets the scheduled worker in |
 | `WEBHOOK_SECRET` | The private part of the webhook address |
 | `EVAL_HOOKS_ENABLED` | `true` turns on the test hooks |
