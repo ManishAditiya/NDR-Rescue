@@ -2,6 +2,8 @@
 
 **Live app:** https://ndr-rescue-tan.vercel.app · **Ops console:** https://ndr-rescue-tan.vercel.app/ops
 
+**Test login:** none needed. The console is open for this demo; choose "New test chat" to try the customer side.
+
 [![CI](https://github.com/ManishAditiya/NDR-Rescue/actions/workflows/ci.yml/badge.svg)](https://github.com/ManishAditiya/NDR-Rescue/actions/workflows/ci.yml)
 
 **An agent that saves failed deliveries before they turn into returns.**
@@ -65,7 +67,7 @@ Decisions worth knowing:
 - **STOP comes first.** It is checked before anything else, and nobody can message that customer again, the desk included.
 - **Rules before AI.** Rules read the messages at no cost and with no customer data leaving the app. A model can be added as a fallback reader, and it is off by default.
 
-The reasoning and the TMS quirks we found are in [docs/architecture.md](docs/architecture.md).
+The reasoning and the TMS quirks we found are in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 **Built with** Next.js 16, React 19, TypeScript, Postgres (PGlite on a laptop, so there is nothing to install) and Vitest.
 
