@@ -90,7 +90,7 @@ export async function startConversation(input: { ndr: NdrEvent; shipment: Shipme
   const { ndr, shipment, apiKey, source } = input
   const tenant = tmsFor(apiKey).tenant
   const existing = await one<Conversation>(
-    `SELECT * FROM conversations WHERE tenant = $1 AND ndr_id = $2 ${source === 'eval' ? 'AND first_reply_at IS NULL' : "AND source <> 'eval'"} ORDER BY created_at DESC LIMIT 1`,
+    `SELECT * FROM conversations WHERE tenant = $1 AND ndr_id = $2 ${source === 'eval' ? "AND source = 'eval' AND first_reply_at IS NULL" : "AND source <> 'eval'"} ORDER BY created_at DESC LIMIT 1`,
     [tenant, ndr.ndr_id])
   // Starting twice (a retried request, a webhook racing the poller) returns the first chat, not a second message.
   if (existing) return { conversation: existing, messages: await getMessages(existing.id) }
