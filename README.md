@@ -1,5 +1,7 @@
 # NDR Rescue
 
+**Live app:** https://ndr-rescue-tan.vercel.app · **Ops console:** https://ndr-rescue-tan.vercel.app/ops
+
 [![CI](https://github.com/ManishAditiya/NDR-Rescue/actions/workflows/ci.yml/badge.svg)](https://github.com/ManishAditiya/NDR-Rescue/actions/workflows/ci.yml)
 
 **An agent that saves failed deliveries before they turn into returns.**
