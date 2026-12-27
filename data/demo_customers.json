@@ -1,0 +1,12 @@
+[
+  { "name": "Kavya Rao", "reason_code": "CUSTOMER_NOT_REACHABLE", "language": "hinglish", "turns": ["Sorry phone band tha. kal shaam ko bhej do", "Haan sahi hai"] },
+  { "name": "Arun Kumar", "reason_code": "ADDRESS_ISSUE", "language": "ta", "turns": ["முகவரி தவறு. Plot 9, Lane 4, Shivaji Colony, SBI ATM அருகில், பின்கோடு 60002", "மன்னிக்கவும், 600020", "ஆம், சரி", "நாளை மாலை", "ஆம்"] },
+  { "name": "Rohit Singh", "reason_code": "COD_NOT_READY", "language": "hi", "turns": ["नकद नहीं था। क्या मैं ऑनलाइन भुगतान कर सकता हूँ?", "हाँ, सही है", "परसों सुबह", "हाँ"] },
+  { "name": "Meera Joshi", "reason_code": "CUSTOMER_REFUSED", "language": "en", "turns": ["I never ordered this. Cancel it.", "Yes, correct"] },
+  { "name": "Imran Khan", "reason_code": "COD_NOT_READY", "language": "hinglish", "turns": ["Discount do toh le lunga", "Theek hai, parso dopahar bhej do", "Haan"] },
+  { "name": "Sneha Patil", "reason_code": "CUSTOMER_NOT_REACHABLE", "language": "en", "turns": ["STOP"] },
+  { "name": "Vikram Mehta", "reason_code": "FUTURE_DELIVERY_REQUESTED", "language": "en", "turns": ["I was travelling. Deliver tomorrow in the afternoon please", "Actually evening is better", "Yes"] },
+  { "name": "Lakshmi Iyer", "reason_code": "CUSTOMER_NOT_REACHABLE", "language": "ta", "turns": ["ஆம் வேண்டும். நாளை காலை வாருங்கள்.", "ஆம், சரி"] },
+  { "name": "Deepak Yadav", "reason_code": "CUSTOMER_REFUSED", "language": "hi", "turns": ["तुम लोग बेकार हो, परेशान मत करो।"] },
+  { "name": "Anita Das", "reason_code": "CUSTOMER_NOT_REACHABLE", "language": "en", "turns": ["Can I talk to a person please?"] }
+]

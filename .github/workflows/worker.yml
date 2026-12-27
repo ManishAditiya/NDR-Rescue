@@ -1,0 +1,18 @@
+# Vercel's free plan runs cron once a day, so GitHub calls the worker every 5 minutes.
+# Needs two repository secrets: APP_URL (https://your-app.vercel.app) and CRON_SECRET (same value as on Vercel).
+name: Worker
+on:
+  schedule: [{ cron: '*/5 * * * *' }]
+  workflow_dispatch:
+permissions: {}
+concurrency: { group: worker }
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      APP_URL: ${{ secrets.APP_URL }}
+      CRON_SECRET: ${{ secrets.CRON_SECRET }}
+    steps:
+      - if: env.APP_URL != ''
+        run: curl -fsS --max-time 240 -H "Authorization: Bearer $CRON_SECRET" "$APP_URL/api/cron/tick"
