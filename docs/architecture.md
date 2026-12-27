@@ -79,7 +79,7 @@ flowchart LR
 | Symptom | Check | Do |
 |---|---|---|
 | Console shows "TMS writes pending" | `/api/health`, then the TMS status | Nothing. The worker retries with the same keys. |
-| No new chats | "Feed synced" time in the console | Run the Worker action on GitHub, or open the console, which also runs the sync |
+| No new chats | "TMS synced at" time in the console | Run the Worker action on GitHub, or open the console, which also runs the sync |
 | A write was rejected | The chat's timeline shows the TMS code | Fix it with the desk actions |
 | Customer got a wrong slot | Timeline and chat | Book the right slot from the desk. The new decision replaces the old one. |
 | Stop all outreach | n/a | Remove `TMS_API_KEY` and redeploy. Open chats keep working. |
