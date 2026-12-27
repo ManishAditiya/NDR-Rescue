@@ -135,7 +135,7 @@ npm run eval:live -- http://localhost:3000   # through the hooks, against the re
 ## Deploy
 
 1. Import the repository in Vercel. The framework is detected.
-2. Add a Neon Postgres database from the **Storage** tab. It sets `DATABASE_URL`. Tables are created on first use.
+2. Add a Neon Postgres database from the **Storage** tab. It sets `DATABASE_URL`. Tables are created on first use. Without it the app still starts, but keeps chats in memory and loses them when the instance restarts, so use that only for a quick look.
 3. Add the environment variables below, then deploy.
 4. Open `/api/health`. Every check should be `true` except `llm`.
 5. In GitHub, add the repository secrets `APP_URL` and `CRON_SECRET`. The Worker action then runs the sync every 5 minutes, because Vercel's free plan allows one cron run a day.

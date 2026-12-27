@@ -5,7 +5,7 @@ export const config = {
   get tmsApiKey() { return process.env.TMS_API_KEY || '' },
   get databaseUrl() { return process.env.DATABASE_URL || process.env.POSTGRES_URL || '' },
   get isProduction() { return process.env.NODE_ENV === 'production' },
-  /** Vercel keeps no disk between requests, so the embedded database cannot be used there. */
+  /** Vercel keeps no disk between requests, so the embedded database lives in memory there. */
   get isServerless() { return !!process.env.VERCEL },
   get appSecret() {
     if (process.env.APP_SECRET) return process.env.APP_SECRET

@@ -2,6 +2,7 @@
 export default {
   devIndicators: false,
   serverExternalPackages: ['@electric-sql/pglite', 'pg'],
+  outputFileTracingIncludes: { '/*': ['./node_modules/@electric-sql/pglite/dist/*.{js,cjs,wasm,data}'] },
   turbopack: { root: import.meta.dirname },
   async headers() {
     return [{ source: '/:path*', headers: [

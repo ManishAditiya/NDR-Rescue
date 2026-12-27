@@ -66,9 +66,9 @@ async function connect(): Promise<Driver> {
     await driver.exec(`BEGIN; SELECT pg_advisory_xact_lock(726001); ${SCHEMA} COMMIT;`)
     return driver
   }
-  if (config.isServerless) throw new Error('DATABASE_URL is not set. Serverless hosting needs an external Postgres.')
   const { PGlite } = await import('@electric-sql/pglite')
-  const dir = process.env.PGLITE_DIR || path.join(process.cwd(), '.data', 'pg')
+  // Without DATABASE_URL a serverless demo keeps its data in memory, so it is lost when the instance restarts.
+  const dir = process.env.PGLITE_DIR || (config.isServerless ? 'memory://' : path.join(process.cwd(), '.data', 'pg'))
   if (dir !== 'memory://') fs.mkdirSync(dir, { recursive: true })
   const lite = await PGlite.create(dir)
   await lite.exec(SCHEMA)
